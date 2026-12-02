@@ -16,7 +16,7 @@ Music · Video · Scenes · Audience display
 
 **[Русский](#russian) · [English](#english)**
 
-[**Скачать для Windows / Download for Windows**](https://github.com/xook303/qventa-releases/releases/latest)
+[**Скачать 0.7.4 для Windows / Download 0.7.4 for Windows**](https://github.com/xook303/qventa-releases/releases/download/v0.7.4/Qventa_0.7.4_x64-setup.exe)
 
 [Последний выпуск / Latest release](https://github.com/xook303/qventa-releases/releases/latest) · [Изменения / Release notes](https://github.com/xook303/qventa-releases/releases) · [Обратная связь / Feedback](https://github.com/xook303/qventa-releases/issues)
 
@@ -55,7 +55,7 @@ Qventa Live объединяет музыку, видео, сцены и быс�
 
 | Вариант | Скачать |
 | :--- | :--- |
-| **Полный установщик** — для переноса на другой компьютер | [Выбрать файл в последнем выпуске](https://github.com/xook303/qventa-releases/releases/latest) → `Qventa_<версия>_x64-setup.exe` |
+| **Полный установщик** — для переноса на другой компьютер | [Qventa_0.7.4_x64-setup.exe](https://github.com/xook303/qventa-releases/releases/download/v0.7.4/Qventa_0.7.4_x64-setup.exe) |
 
 Запустите установщик, завершите установку и откройте **Qventa Live** через ярлык. Установщик использует системную среду Microsoft Edge WebView2 и при её отсутствии загружает её отдельно.
 
@@ -65,14 +65,11 @@ Qventa Live объединяет музыку, видео, сцены и быс�
 
 Перед обновлением сохраните проект, остановите медиа и закройте экран гостей. Установку лучше выполнять вне рабочего мероприятия.
 
-### Что нового в 0.7.0
+### Что нового в 0.7.4
 
-- Новое название программы — **Qventa Live**.
-- Центральные модули и большой режим получили общую шапку и единое управление закрытием.
-- Обновлены запуск, завершение работы, сохранение проектов и система обновлений.
-- Стандартный запуск открывает файловый менеджер и медиаплеер; музыкальное лото включено в установщик.
+- Исправлены мелкие ошибки.
 
-[Изменения 0.7.0](https://github.com/xook303/qventa-releases/releases/tag/v0.7.0)
+[Изменения 0.7.4](https://github.com/xook303/qventa-releases/releases/tag/v0.7.4)
 
 <details>
 <summary><b>Проверка файлов и состав поставки</b></summary>
@@ -128,7 +125,7 @@ Qventa Live brings music, video, scenes and quick media triggers into one Window
 
 | Option | Download |
 | :--- | :--- |
-| **Full installer** — for transferring to another computer | [Choose a file from the latest release](https://github.com/xook303/qventa-releases/releases/latest) → `Qventa_<version>_x64-setup.exe` |
+| **Full installer** — for transferring to another computer | [Qventa_0.7.4_x64-setup.exe](https://github.com/xook303/qventa-releases/releases/download/v0.7.4/Qventa_0.7.4_x64-setup.exe) |
 
 Run the installer, complete setup and open **Qventa Live** using its shortcut. The installer uses the system Microsoft Edge WebView2 runtime and downloads it separately if missing.
 
@@ -138,21 +135,18 @@ Open **Settings → Updates → Check for updates**. When a new version is avail
 
 Save your project, stop media playback and close the audience display before updating. Schedule installation outside your live event.
 
-### New in 0.6.9
+### New in 0.7.4
 
-- The app is now named **Qventa Live**.
-- Center modules and large mode share a consistent header and close control.
-- Startup, shutdown, project persistence and updates have been improved.
-- Standard startup opens File Manager and Media Player; Music Lotto is included in the installer.
+- Minor bug fixes.
 
-[Changelog 0.6.9](https://github.com/xook303/qventa-releases/releases/tag/v0.6.9)
+[Changelog 0.7.4](https://github.com/xook303/qventa-releases/releases/tag/v0.7.4)
 
 <details>
 <summary><b>File verification and included modules</b></summary>
 
-The web installer and update system verify **Ed25519** metadata signatures and the package's **SHA-256** checksum. Windows Authenticode signing is not currently provided, so Windows may show an “Unknown publisher” notice.
+The update system verifies **Ed25519** metadata signatures and the package's **SHA-256** checksum. Windows Authenticode signing is not currently provided, so Windows may show an “Unknown publisher” notice.
 
-The public package includes six modules: Media Library, Media Player, Scenes, Media Pads, Timer and Music Lotto.
+The public package includes seven modules: Presentations, File Manager, Media Player, Scenes, Media Pads, Timer and Music Lotto.
 
 
 </details>
